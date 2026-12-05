@@ -123,11 +123,11 @@ Arayüzden sunucuya ve mobile kadar bir ürünün her katmanında çalışıyoru
 ### ✍️ Son yazılarım
 
 <!-- BLOG-POST-LIST:START -->
+- [Bir yapay zekâ ajanı iki hafta boyunca Perplexity&#39;ye saldırdı](https://musabustun.dev/blog/yapay-zeka-ajani-perplexity-saldirisi)
 - [Pot: yasak kelime oyununu telefona taşırken kartı nasıl gizli tuttum](https://musabustun.dev/blog/pot-yasak-kelime-oyunu)
 - [Yapay zekâya hız sınırı: Anthropic neden frene bastı?](https://musabustun.dev/blog/yapay-zekaya-hiz-siniri-anthropic)
 - [Bir haftada App Store&#39;a: Fokus&#39;u nasıl yaptım](https://musabustun.dev/blog/fokus-yks-calisma-takibi-uygulamasi)
 - [Keşke: iPhone bütçe uygulamamı nasıl yaptım](https://musabustun.dev/blog/keske-iphone-butce-uygulamasi)
-- [Tarayıcıda gezilen 3B bir iş merkezi yaptım](https://musabustun.dev/blog/ofis-3b-voxel-is-merkezi)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Liste her gün <a href="https://musabustun.dev/rss.xml">RSS</a>'ten otomatik güncellenir · <a href="https://musabustun.dev/blog">Tüm yazılar →</a></sub>
